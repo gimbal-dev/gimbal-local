@@ -733,7 +733,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776"
 dependencies = [
  "libc",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -1139,9 +1139,9 @@ checksum = "ccb1839dadf7e92244d8ae02a6b60f8d120c5674341dc18d401b715809641667"
 
 [[package]]
 name = "iommufd-ioctls"
-version = "0.4.0"
+version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "848d491b399f8551129347bb949870eb3eee2b390e435dc29570a902e166f353"
+checksum = "fe100490a9ee57e6d2e0240585f60b196da478179a5b8325992877e9900e7083"
 dependencies = [
  "iommufd-bindings",
  "libc",
@@ -1372,7 +1372,7 @@ dependencies = [
 [[package]]
 name = "micro_http"
 version = "0.1.0"
-source = "git+https://github.com/firecracker-microvm/micro-http?branch=main#7975fe0e59000e8c41cb1d58fbd39ffa102e5b27"
+source = "git+https://github.com/firecracker-microvm/micro-http?branch=main#0fa811772ef02d99604c580b8ef4c21072792759"
 dependencies = [
  "libc",
  "vmm-sys-util",
@@ -1407,9 +1407,9 @@ dependencies = [
 
 [[package]]
 name = "mshv-bindings"
-version = "0.7.1"
+version = "0.7.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9b4b2414499597c6e31b1cd25239f19e8e8c55023b3bf8fcfa44d927cff6a123"
+checksum = "3afc9f67bc95eec8d1b936515e84351ec6698ad511e2ee0f45c13531265504cc"
 dependencies = [
  "libc",
  "num_enum",
@@ -1421,9 +1421,9 @@ dependencies = [
 
 [[package]]
 name = "mshv-ioctls"
-version = "0.7.1"
+version = "0.7.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c30d1b5b76a709e30b46248f52bbb44dde04a659d6d58255c7f06c88d528d210"
+checksum = "a282f87d11105de6fca8e4b0a61833508db1198c0141c17ddf244224f8b0a2e9"
 dependencies = [
  "libc",
  "mshv-bindings",
@@ -1972,7 +1972,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -2285,7 +2285,7 @@ dependencies = [
  "getrandom 0.4.3",
  "once_cell",
  "rustix",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -2508,9 +2508,9 @@ dependencies = [
 
 [[package]]
 name = "vfio-ioctls"
-version = "0.10.1"
+version = "0.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eaeeedbd6dd200213f7a809ed87715c46386590b6035d5f28c7bf72728f446cc"
+checksum = "c805a102e4b097b63411193b86568294bf9a6da38fb6cacb3652fa5b36dae7cd"
 dependencies = [
  "bitflags 2.13.2",
  "byteorder",
